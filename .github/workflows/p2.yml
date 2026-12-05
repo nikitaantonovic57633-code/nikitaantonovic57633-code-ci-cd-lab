@@ -1,4 +1,4 @@
-name: P2
+name: p2
 
 on:
   push:
@@ -14,6 +14,6 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Check
-        id: check
-        uses: actions/check
+      - name: Checkout repository
+        id: checkout
+        uses: actions/checkout@v7
